@@ -1,7 +1,0 @@
-{
-  "required": true,
-  "package": "me.suschunks.mixin",
-  "compatibilityLevel": "JAVA_21",
-  "mixins": ["LevelChunkMixin"],
-  "injectors": { "defaultRequire": 1 }
-}
