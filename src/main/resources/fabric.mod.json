@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "suschunks",
-  "version": "1.0",
+  "version": "1.1",
   "name": "SusChunks",
   "description": "Marks chunks with redstone or amethyst activity in worlds you host.",
   "environment": "*",

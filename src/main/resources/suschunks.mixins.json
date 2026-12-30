@@ -2,6 +2,12 @@
   "required": true,
   "package": "me.suschunks.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": ["LevelChunkMixin"],
-  "injectors": { "defaultRequire": 1 }
+  "mixins": [
+    "LevelChunkMixin",
+    "DisplayInvoker",
+    "BlockDisplayInvoker"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
 }
